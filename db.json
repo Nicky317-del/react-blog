@@ -1,0 +1,9 @@
+{
+  "snacks": [
+    { "id": 1, "name": "Burger", "price": 50 },
+    { "id": 2, "name": "Pizza", "price": 100 },
+    { "id": 3, "name": "Juice", "price": 30 }
+  ],
+  "students": [],
+  "orders": []
+}
